@@ -1,17 +1,1 @@
-
-## About me
-
-- 🧑‍🎓 First-year engineering student (InfoScience) in India  
-- 🌱 Learning **full-stack web dev (MERN)**    
-- ⚡ I enjoy **making music and sports** 
-- 💻 Working on and Learning: **Java, JavaScript, React, Node.js, Express, MongoDB, Git, GitHub**
-
-## Current Projects
-
-- 🌾 **FarmConnect**: Connects local farmers around Bangalore directly with consumers  
-
-## Find me at
-
-- 💼 LinkedIn: [Prarabdha Bharadwaj](https://www.linkedin.com/in/prarxbdha)
-- 📸 Instagram: [@prarxbdha](https://www.instagram.com/prarxbdha)
- 
+I like to create.
