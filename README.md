@@ -1,10 +1,6 @@
-<h1 align="center">Hi, I'm Prarabdha</h1>
-<h3 align="center">I like to create.</h3>
+<h1>I'm Prarabdha</h1>
+<h3>I like to create.</h3>
 
-<p align="center">
-  Student at DSCE Bengaluru. I build things across the stack, from a browser engine written in Rust<br/>
-  to Android apps, desktop tools and small utilities for AI coding agents.
-</p>
 
 ---
 
