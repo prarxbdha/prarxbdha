@@ -40,21 +40,3 @@
 
 ---
 
-### Right now
-
-- Building Fossa's layout engine and rendering pipeline
-- Solving a LeetCode problem every day
-
----
-
-### Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prarxbdha&show_icons=true&hide_border=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prarxbdha&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=prarxbdha&hide_border=true&theme=transparent" />
-</p>
-## I like to create.
