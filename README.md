@@ -8,10 +8,9 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Fossa](https://github.com/prarxbdha/Fossa)** | A minimalist desktop browser with its **own rendering engine**: HTML tokenizer → DOM → CSS → layout → paint, all from first principles. | Rust · Tauri · React · TypeScript |
+| **[Fossa](https://github.com/prarxbdha/Fossa)** | A minimalist desktop browser with its **own rendering engine** | Rust · Tauri · React · TypeScript |
 | **[Remuse](https://github.com/prarxbdha/Remuse)** | Turns an old phone (or a new one) into a simple, always-on music player display. | Kotlin · Jetpack Compose |
 | **[RepoLens](https://github.com/prarxbdha/RepoLens)** | Read-only GitHub MCP server that lets AI clients explore repos without cloning them, with 21 tools and Tree-sitter static analysis. | TypeScript · Node.js · MCP |
-| **[JReview](https://github.com/prarxbdha/JReview)** | Console app that classifies e-commerce reviews as `VERIFIED`, `SPAM` or `TOXIC` using a local Ollama model, stored in MySQL. | Java · JDBC · Ollama · MySQL |
 | **[CGOL](https://github.com/prarxbdha/CGOL)** | Conway's Game of Life in Swing, with a squircle grid, synced controls and live colour picking. | Java · Swing · Maven |
 
 ---
